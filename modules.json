@@ -987,7 +987,7 @@
         },
         {
             "id": "video-to-bootanimation",
-            "last_update": 1788679494000,
+            "last_update": 1798223861000,
             "notes_url": "https://raw.githubusercontent.com/Magisk-Modules-Alt-Repo/video-to-bootanimation/main/README.md",
             "prop_url": "https://raw.githubusercontent.com/Magisk-Modules-Alt-Repo/video-to-bootanimation/main/module.prop",
             "stars": 137,
@@ -1051,10 +1051,10 @@
         },
         {
             "id": "YetAnotherBootloopProtector",
-            "last_update": 1788679382000,
+            "last_update": 1798223217000,
             "notes_url": "https://raw.githubusercontent.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector/main/README.md",
             "prop_url": "https://raw.githubusercontent.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector/main/module.prop",
-            "stars": 217,
+            "stars": 216,
             "zip_url": "https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector/archive/main.zip"
         },
         {
